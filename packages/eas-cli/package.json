@@ -59,7 +59,7 @@
     "ignore": "5.3.0",
     "indent-string": "4.0.0",
     "jks-js": "1.1.0",
-    "joi": "17.11.0",
+    "joi": "17.13.6",
     "jsonwebtoken": "9.0.0",
     "keychain": "1.5.0",
     "log-symbols": "4.1.0",
